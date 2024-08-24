@@ -43,9 +43,8 @@ Startups can create and start a Fundraising campaign
 #### Actor
 - Investor: Invest in the Fundraising Campaign
 - Startup: Get an investment
-- Admin: Supervise the investment
 #### Goal
-Investors will be able to invest in the Startup Fundraising Campaign under Admin supervision.
+Investors can invest in the Startup Fundraising Campaign
 #### Scope
 - No transaction committed in the system
 #### Precondition
@@ -57,9 +56,6 @@ Investors will be able to invest in the Startup Fundraising Campaign under Admin
 2. The investor got redirected to the Investment Page
 3. The investor fills out the investment form (including the amount proposed)
 4. Investor check and confirm the form
-5. Admin get the investment proposal
-6. Admin validates and approves the proposal
 7. Investor and Startup get notification about the confirmation of the deal. 
 #### Extension
 1. In **step 4**, if the investor filled in the invalid field. After the confirmation, the investor will be redirected back to the investment form and notified about invalid information.
-2. In **step 6**, if admin reject the proposal. The notification will be sent to the investor and startup that the deal has failed.
