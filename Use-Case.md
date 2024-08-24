@@ -16,7 +16,7 @@
 5. After identification and authentication to the selected method, the user got redirected to the Home Page
 #### Extention
 1. From **step 3** if the user fails to authenticate with the selected method. The user will be redirected back to the Authentication Page.
-
+___
 ### Startup Create Fundraising Campaign
 #### Actor
 - Startup: Create and Start a Fundraising Campaign
@@ -38,7 +38,7 @@ Startups can create and start a Fundraising campaign
 7. Startups get notification about the Fundraising Campaign approval.
 8. The Fundraising Campaign started and the Business Portfolio is available in the system.
 #### Extension
-
+___
 ### Investor Invest in Fundraising Campaign
 #### Actor
 - Investor: Invest in the Fundraising Campaign
@@ -59,13 +59,13 @@ Investors can invest in the Startup Fundraising Campaign
 7. Investor and Startup get notification about the confirmation of the deal. 
 #### Extension
 1. In **step 4**, if the investor filled in the invalid field. After the confirmation, the investor will be redirected back to the investment form and notified about invalid information.
-
+___
 ### Investor Request for the Dataroom
 #### Actor
 - Investor: Get access to the business's data room
 - Startup: Control access for the investor
 #### Goal
-Investors will be able to access the dataroom if they got permission from the startup (data owner).
+Investors can access the data room if they get permission from the startup (data owner).
 #### Scope
 - No transaction committed in the system
 #### Precondition
@@ -79,5 +79,5 @@ Investors will be able to access the dataroom if they got permission from the st
 4. Investor receives a notification
 5. Investors can access/download the data room from the Business Portfolio Page.
 #### Extension
-1. In **step 3**, if the startup deny the access, the investor will get a notification. No data room will be serve.
-
+1. In **step 3**, the investor will get a notification if the startup denies access. No data room will be served.
+___
