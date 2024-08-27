@@ -1,8 +1,8 @@
 # B2D Ventures Project Use Case
 ## Use Case Diagram
-![](https://cdn.discordapp.com/attachments/1274728297225392218/1276453159983648779/Untitled-2024-08-13-1436.png?ex=66ca3de4&is=66c8ec64&hm=0ee286158a9c64c29badb9ade6fb823b8bcc8a1be29b532105f4fe7f76d433e1&=)
-## Use Case
+![Untitled-2024-08-13-1436](https://github.com/user-attachments/assets/9b593345-4930-431e-b410-bd13c0e8fa67)
 
+## Use Case
 ### User Login
 #### Actor
 - Investor
