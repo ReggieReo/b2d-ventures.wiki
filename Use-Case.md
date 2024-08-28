@@ -18,6 +18,7 @@
 1. From **step 3** if the user fails to authenticate with the selected method. The user will be redirected back to the Authentication Page.
 ___
 ### Startup Create Fundraising Campaign
+![Startup Start Fundraising Campaign drawio](https://github.com/user-attachments/assets/83c01b9f-ebe4-4a20-b797-af5a56d0376d)
 #### Actor
 - Startup: Create and Start a Fundraising Campaign
 - Admin: Supervise the Fundraising Campaign
@@ -34,12 +35,15 @@ Startups can create and start a Fundraising campaign
 3. Startup fills in the form
 4. Startup check and confirm the information
 5. Admin get Fundraising Campaign Proposal
-6.  Admin validates and approves the proposal
+6. Admin validates and approves the proposal
 7. Startups get notification about the Fundraising Campaign approval.
 8. The Fundraising Campaign started and the Business Portfolio is available in the system.
 #### Extension
+1. In **step 4**, if admin deny the proposal, the notification will be send to startup. No Fundraising will be held.
 ___
 ### Investor Invest in Fundraising Campaign
+![Investor Invest In Fundraising Campaign drawio](https://github.com/user-attachments/assets/149f3b7c-f6e1-4ea6-9835-6c58c5e72ce6)
+
 #### Actor
 - Investor: Invest in the Fundraising Campaign
 - Startup: Get an investment
@@ -61,6 +65,8 @@ Investors can invest in the Startup Fundraising Campaign
 1. In **step 4**, if the investor filled in the invalid field. After the confirmation, the investor will be redirected back to the investment form and notified about invalid information.
 ___
 ### Investor Request for the Dataroom
+![Investor Request For Dataroom](https://github.com/user-attachments/assets/1f9ed7d6-2dc0-423b-b77b-6a0c05904bc4)
+
 #### Actor
 - Investor: Get access to the business's data room
 - Startup: Control access for the investor
