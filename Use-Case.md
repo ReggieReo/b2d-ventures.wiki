@@ -121,3 +121,18 @@ ___
 6. System asks if admin is sure to deleted the account.
 7. Admin click confirm for deleting user's account.
 8. The account is deleted.
+___
+### Checkout
+#### Actor  
+- Startup
+- Admin
+#### Precondition
+- Startup must logged in before the checkout
+- Startup must open Fundraising Dashboard Page
+- Fundraising Campaign need to reach the goal fund
+#### Main Success Scenario  
+1. Startup click checkout
+2. Admin got the notification about the checkout request
+3. Admin validate the checkout and contact via given contact the startup for futher finacial operation
+4. After the financial oeprations has done. Admin select "Confirm End Fundraising" to stop the fundraising campaign.
+___
