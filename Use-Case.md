@@ -136,3 +136,14 @@ ___
 3. Admin validate the checkout and contact via given contact the startup for futher finacial operation
 4. After the financial oeprations has done. Admin select "Confirm End Fundraising" to stop the fundraising campaign.
 ___
+### Campaign Financial Dashboard
+#### Actor  
+- Startup
+#### Precondition
+- Startup must logged in
+- Startup must have an active fundraising campaign
+#### Main Success Scenario  
+1. Startup click Campaign Financial Dashboard
+2. Redirect to the Campagin Financial Dashboard Page
+3. Display the information about the Campaign
+___
