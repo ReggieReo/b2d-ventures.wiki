@@ -87,3 +87,37 @@ Investors can access the data room if they get permission from the startup (data
 #### Extension
 1. In **step 3**, the investor will get a notification if the startup denies access. No data room will be served.
 ___
+### Update Their Own Account
+#### Actor
+- User
+> In this case, the User will be used to refer to the Investor and Startup
+#### Precondition
+* User need to be singed-in
+#### Main Success Scenario
+1. User click on user profile button.
+2. System shows the current user's account detail.
+3. User click choose which user's account data to update.
+4. User updates the account.
+5. The account is updated.
+#### Extension
+In step #2
+1. User can click on profile avatar to change their profile avatar.
+2. User can change their account's name.
+3. User can delete their account.
+4. User can add more emails to their account.
+5. User can add more social account to link to their account.
+___
+### Add/Delete User Account
+#### Actor
+- Admin
+#### Precondition
+* Admin needed to be signed-in
+#### Main Success Scenario
+1. Admin click on user account management page.
+2. System show all user's account information
+3. Admin click on user which is going to be deleted.
+4. System show user's detail with deleted button.
+5. Admin click on delete account button.
+6. System asks if admin is sure to deleted the account.
+7. Admin click confirm for deleting user's account.
+8. The account is deleted.
