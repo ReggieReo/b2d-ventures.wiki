@@ -1,6 +1,6 @@
 # B2D Ventures Project Use Case
 ## Use Case Diagram
-![B2D Usecase Diagram](https://github.com/user-attachments/assets/dd609825-f704-47d4-b7da-1a7353069057)
+![B2D Usecase Diagram](https://github.com/user-attachments/assets/bbd4c257-7d7d-4be8-bfbb-72419a48daa9)
 
 ## Use Case
 ### User Login
